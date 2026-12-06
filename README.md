@@ -14,11 +14,11 @@ x install libsrtp
 
 ## Code insight
 
-Total: **30,493** lines of code across **108** files in the top 5 languages.
+Total: **30,509** lines of code across **108** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 23,596 | 6,786 | 4,443 | 53 |
+| C | 23,612 | 6,792 | 4,442 | 53 |
 | CHeader | 3,182 | 3,470 | 981 | 38 |
 | Css | 1,216 | 22 | 241 | 1 |
 | CMake | 683 | 26 | 107 | 9 |
@@ -42,44 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.1` (2026-09-21)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 1,406 · **Forks**: 534 · **Open issues**: 303 · **Contributors**: 95
+- **Stars**: 1,406 · **Forks**: 534 · **Open issues**: 303 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 465 · **Open PRs**: 9 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1868
+- **Releases**: 18 · **Merged PRs**: 469 · **Open PRs**: 5 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 19 | 7 | 0 | 0 | 17 |
-| last60d | 2026-10-06 | 0 | 28 | 7 | 1 | 0 | 25 |
-| 90d | 2026-09-06 | 1 | 28 | 7 | 1 | 0 | 26 |
-| last180d | 2026-06-08 | 1 | 35 | 7 | 3 | 1 | 39 |
-| 360d | 2025-12-10 | 2 | 60 | 7 | 9 | 1 | 78 |
-| last720d | 2024-12-15 | 3 | 82 | 8 | 25 | 4 | 175 |
-
-## Distribution status
-
-Reported by **179** distros on [repology.org](https://repology.org/project/libsrtp). **7** are ✅ on the latest upstream release, **153** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.8.0` | ⚠️ outdated |
-| Debian 14 | `2.8.0` | ⚠️ outdated |
-| Debian 13 | `2.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
-| Arch | `2.8.2` | ⚠️ outdated |
-| Fedora rawhide | `2.8.1` | ⚠️ outdated |
-| Nix unstable | `2.8.1` | ⚠️ outdated |
-| Void | `2.8.2` | ⚠️ outdated |
-| Alpine edge | `2.8.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.8.2` | ⚠️ outdated |
+| 30d | 2026-11-06 | 0 | 22 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 32 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 32 | 3 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 39 | 3 | 3 | 1 | 0 |
+| 360d | 2025-12-11 | 2 | 64 | 3 | 9 | 1 | 0 |
+| last720d | 2024-12-16 | 3 | 86 | 4 | 24 | 4 | 186 |
 
 ## Improve this data
 
@@ -90,4 +72,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:13:20Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:41Z._
