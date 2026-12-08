@@ -1,0 +1,161 @@
+about:
+  description: "Library for SRTP (Secure Realtime Transport Protocol) "
+  license: NOASSERTION
+  homepage: 
+  head: 1f72321
+  archived: false
+  latestVersion: "v2.8.3"
+  latestRelease: "v2.8.3"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T11:09:50Z
+timeline:
+  created: 2013-03-28
+  lastCommit: 2026-12-05
+  lastVersion: 2026-12-07
+  lastRelease: 2026-12-07
+  lastPrerelease: 
+popularity:
+  star: 1406
+  watcher: 98
+  fork: 535
+  release: 19
+  contributor: 96
+  pullRequest: 558
+  issue: 303
+language:
+  C: 1337942
+  C++: 67326
+  CMake: 26997
+  Shell: 26208
+  M4: 16501
+  Makefile: 16093
+  Meson: 16073
+totalBytes: 1507140
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 1
+    mergedPR: 22
+    openPR: 5
+    closedIssue: 0
+    openIssue: 0
+    commit: 16
+  last60d:
+    since: 2026-10-09
+    release: 1
+    mergedPR: 31
+    openPR: 5
+    closedIssue: 0
+    openIssue: 0
+    commit: 29
+  last90d:
+    since: 2026-09-09
+    release: 2
+    mergedPR: 32
+    openPR: 5
+    closedIssue: 1
+    openIssue: 0
+    commit: 31
+  last180d:
+    since: 2026-06-11
+    release: 2
+    mergedPR: 39
+    openPR: 5
+    closedIssue: 3
+    openIssue: 1
+    commit: 45
+  last360d:
+    since: 2025-12-13
+    release: 3
+    mergedPR: 64
+    openPR: 5
+    closedIssue: 9
+    openIssue: 1
+    commit: 84
+  last720d:
+    since: 2024-12-18
+    release: 4
+    mergedPR: 86
+    openPR: 6
+    closedIssue: 24
+    openIssue: 4
+    commit: 184
+total:
+  release: 19
+  mergedPR: 469
+  openPR: 7
+  closedIssue: 292
+  openIssue: 11
+  commit: 1879
+---
+path: /home/runner/.x-repo/github.com/cisco/libsrtp
+collectedAt: 2026-12-08T11:09:52Z
+loc:
+  C:
+    code: 23612
+    comments: 6792
+    blanks: 4442
+    files: 53
+  CHeader:
+    code: 3182
+    comments: 3470
+    blanks: 981
+    files: 38
+  Css:
+    code: 1216
+    comments: 22
+    blanks: 241
+    files: 1
+  CMake:
+    code: 683
+    comments: 26
+    blanks: 107
+    files: 9
+  Autoconf:
+    code: 648
+    comments: 1659
+    blanks: 660
+    files: 7
+  Sh:
+    code: 597
+    comments: 219
+    blanks: 186
+    files: 5
+  Meson:
+    code: 453
+    comments: 25
+    blanks: 74
+    files: 7
+  ModuleDef:
+    code: 75
+    comments: 0
+    blanks: 0
+    files: 1
+  Json:
+    code: 30
+    comments: 0
+    blanks: 0
+    files: 1
+  Cpp:
+    code: 13
+    comments: 0
+    blanks: 4
+    files: 1
+  Markdown:
+    code: 0
+    comments: 467
+    blanks: 183
+    files: 2
+  Text:
+    code: 0
+    comments: 307
+    blanks: 17
+    files: 2
+total:
+  code: 30517
+  comments: 12987
+  blanks: 6895
+  files: 127
+---
+
+---
