@@ -24,16 +24,6 @@ Total: **30,509** lines of code across **108** files in the top 5 languages.
 | CMake | 683 | 26 | 107 | 9 |
 | Autoconf | 648 | 1,659 | 660 | 7 |
 
-## OpenSSF Scorecard
-
-Overall score: **5 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/cisco/libsrtp>
@@ -41,27 +31,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.8.1` (2026-09-21)
+- **Latest**: `v2.8.3` (2026-12-07)
 - **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 1,406 · **Forks**: 534 · **Open issues**: 303 · **Contributors**: 96
+- **Stars**: 1,406 · **Forks**: 535 · **Open issues**: 303 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 469 · **Open PRs**: 5 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1879
+- **Releases**: 19 · **Merged PRs**: 469 · **Open PRs**: 7 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 22 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 32 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 1 | 32 | 3 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 1 | 39 | 3 | 3 | 1 | 0 |
-| 360d | 2025-12-11 | 2 | 64 | 3 | 9 | 1 | 0 |
-| last720d | 2024-12-16 | 3 | 86 | 4 | 24 | 4 | 186 |
+| 30d | 2026-11-08 | 1 | 22 | 5 | 0 | 0 | 16 |
+| last60d | 2026-10-09 | 1 | 31 | 5 | 0 | 0 | 29 |
+| 90d | 2026-09-09 | 2 | 32 | 5 | 1 | 0 | 31 |
+| last180d | 2026-06-11 | 2 | 39 | 5 | 3 | 1 | 45 |
+| 360d | 2025-12-13 | 3 | 64 | 5 | 9 | 1 | 84 |
+| last720d | 2024-12-18 | 4 | 86 | 6 | 24 | 4 | 184 |
 
 ## Improve this data
 
@@ -72,4 +62,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:41Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:10:12Z._
