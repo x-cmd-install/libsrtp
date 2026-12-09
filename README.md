@@ -24,6 +24,16 @@ Total: **30,509** lines of code across **108** files in the top 5 languages.
 | CMake | 683 | 26 | 107 | 9 |
 | Autoconf | 648 | 1,659 | 660 | 7 |
 
+## OpenSSF Scorecard
+
+Overall score: **5 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/cisco/libsrtp>
@@ -36,7 +46,7 @@ Total: **30,509** lines of code across **108** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,406 · **Forks**: 535 · **Open issues**: 303 · **Contributors**: 96
+- **Stars**: 1,407 · **Forks**: 535 · **Open issues**: 303 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -46,12 +56,30 @@ Total: **30,509** lines of code across **108** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 22 | 5 | 0 | 0 | 16 |
-| last60d | 2026-10-09 | 1 | 31 | 5 | 0 | 0 | 29 |
-| 90d | 2026-09-09 | 2 | 32 | 5 | 1 | 0 | 31 |
-| last180d | 2026-06-11 | 2 | 39 | 5 | 3 | 1 | 45 |
-| 360d | 2025-12-13 | 3 | 64 | 5 | 9 | 1 | 84 |
-| last720d | 2024-12-18 | 4 | 86 | 6 | 24 | 4 | 184 |
+| 30d | 2026-11-09 | 1 | 22 | 5 | 0 | 0 | 16 |
+| last60d | 2026-10-10 | 1 | 31 | 5 | 0 | 0 | 29 |
+| 90d | 2026-09-10 | 2 | 32 | 5 | 1 | 0 | 31 |
+| last180d | 2026-06-12 | 2 | 39 | 5 | 3 | 1 | 45 |
+| 360d | 2025-12-14 | 3 | 64 | 5 | 9 | 1 | 84 |
+| last720d | 2024-12-19 | 4 | 86 | 6 | 24 | 4 | 184 |
+
+## Distribution status
+
+Reported by **181** distros on [repology.org](https://repology.org/project/libsrtp). **27** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.8.0` | ⚠️ outdated |
+| Debian 14 | `2.8.0` | ⚠️ outdated |
+| Debian 13 | `2.7.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
+| Arch | `2.8.3` | ✅ latest |
+| Fedora rawhide | `2.8.3` | ✅ latest |
+| Nix unstable | `2.8.1` | ⚠️ outdated |
+| Void | `2.8.3` | ✅ latest |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.8.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +90,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:10:12Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:08:05Z._
