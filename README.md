@@ -14,15 +14,25 @@ x install libsrtp
 
 ## Code insight
 
-Total: **31,025** lines of code across **109** files in the top 5 languages.
+Total: **31,497** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 24,070 | 6,862 | 4,489 | 54 |
+| C | 24,530 | 6,871 | 4,534 | 55 |
 | CHeader | 3,182 | 3,482 | 980 | 38 |
 | Css | 1,216 | 22 | 241 | 1 |
 | CMake | 693 | 26 | 108 | 9 |
-| Autoconf | 652 | 1,659 | 661 | 7 |
+| Autoconf | 656 | 1,659 | 662 | 7 |
+
+## OpenSSF Scorecard
+
+Overall score: **5 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -32,26 +42,44 @@ Total: **31,025** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.8.3` (2026-12-07)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 1,409 · **Forks**: 538 · **Open issues**: 303 · **Contributors**: 97
+- **Stars**: 1,409 · **Forks**: 539 · **Open issues**: 303 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 486 · **Open PRs**: 8 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1909
+- **Releases**: 19 · **Merged PRs**: 488 · **Open PRs**: 6 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 27 | 6 | 0 | 0 | 22 |
-| last60d | 2026-10-20 | 1 | 42 | 6 | 0 | 0 | 42 |
-| 90d | 2026-09-20 | 2 | 49 | 6 | 1 | 0 | 47 |
-| last180d | 2026-06-22 | 2 | 56 | 6 | 3 | 1 | 61 |
-| 360d | 2025-12-24 | 3 | 81 | 6 | 9 | 1 | 100 |
-| last720d | 2024-12-29 | 4 | 103 | 7 | 24 | 4 | 214 |
+| 30d | 2026-11-20 | 1 | 29 | 4 | 0 | 0 | 24 |
+| last60d | 2026-10-21 | 1 | 44 | 4 | 0 | 0 | 44 |
+| 90d | 2026-09-21 | 2 | 51 | 4 | 1 | 0 | 49 |
+| last180d | 2026-06-23 | 2 | 58 | 4 | 3 | 1 | 63 |
+| 360d | 2025-12-25 | 3 | 82 | 4 | 9 | 1 | 102 |
+| last720d | 2024-12-30 | 4 | 105 | 5 | 24 | 4 | 217 |
+
+## Distribution status
+
+Reported by **179** distros on [repology.org](https://repology.org/project/libsrtp). **32** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.8.0` | ⚠️ outdated |
+| Debian 14 | `2.8.0` | ⚠️ outdated |
+| Debian 13 | `2.7.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
+| Arch | `2.8.3` | ✅ latest |
+| Fedora rawhide | `2.8.3` | ✅ latest |
+| Nix unstable | `2.8.1` | ⚠️ outdated |
+| Void | `2.8.3` | ✅ latest |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.8.3` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +90,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:52Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:24:47Z._
