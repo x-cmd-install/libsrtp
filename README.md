@@ -14,12 +14,12 @@ x install libsrtp
 
 ## Code insight
 
-Total: **31,497** lines of code across **110** files in the top 5 languages.
+Total: **31,628** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 24,530 | 6,871 | 4,534 | 55 |
-| CHeader | 3,182 | 3,482 | 980 | 38 |
+| C | 24,665 | 6,873 | 4,552 | 55 |
+| CHeader | 3,177 | 3,498 | 979 | 38 |
 | Css | 1,216 | 22 | 241 | 1 |
 | CMake | 693 | 26 | 108 | 9 |
 | Autoconf | 656 | 1,659 | 662 | 7 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.3` (2026-12-07)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 488 · **Open PRs**: 9 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1912
+- **Releases**: 19 · **Merged PRs**: 489 · **Open PRs**: 9 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1914
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 26 | 7 | 0 | 0 | 19 |
-| last60d | 2026-10-22 | 1 | 44 | 7 | 0 | 0 | 44 |
-| 90d | 2026-09-22 | 1 | 51 | 7 | 1 | 0 | 49 |
-| last180d | 2026-06-24 | 2 | 58 | 7 | 3 | 1 | 62 |
-| 360d | 2025-12-26 | 3 | 82 | 7 | 9 | 1 | 102 |
-| last720d | 2024-12-31 | 4 | 105 | 8 | 24 | 4 | 217 |
+| 30d | 2026-11-22 | 1 | 27 | 7 | 0 | 0 | 20 |
+| last60d | 2026-10-23 | 1 | 45 | 7 | 0 | 0 | 45 |
+| 90d | 2026-09-23 | 1 | 52 | 7 | 1 | 0 | 50 |
+| last180d | 2026-06-25 | 2 | 59 | 7 | 3 | 1 | 63 |
+| 360d | 2025-12-27 | 3 | 83 | 7 | 9 | 1 | 103 |
+| last720d | 2025-01-01 | 4 | 106 | 8 | 24 | 4 | 219 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:12:33Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:53:32Z._
