@@ -56,12 +56,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 28 | 8 | 0 | 0 | 22 |
-| last60d | 2026-10-28 | 1 | 47 | 9 | 0 | 0 | 47 |
-| 90d | 2026-09-28 | 1 | 54 | 9 | 1 | 0 | 52 |
-| last180d | 2026-06-30 | 2 | 61 | 9 | 3 | 1 | 65 |
-| 360d | 2026-01-01 | 3 | 85 | 9 | 9 | 1 | 105 |
-| last720d | 2025-01-06 | 4 | 108 | 10 | 23 | 4 | 223 |
+| 30d | 2026-11-28 | 1 | 28 | 8 | 0 | 0 | 18 |
+| last60d | 2026-10-29 | 1 | 47 | 9 | 0 | 0 | 44 |
+| 90d | 2026-09-29 | 1 | 54 | 9 | 1 | 0 | 52 |
+| last180d | 2026-07-01 | 2 | 61 | 9 | 3 | 1 | 65 |
+| 360d | 2026-01-02 | 3 | 85 | 9 | 9 | 1 | 104 |
+| last720d | 2025-01-07 | 4 | 108 | 10 | 23 | 4 | 223 |
+
+## Distribution status
+
+Reported by **183** distros on [repology.org](https://repology.org/project/libsrtp). **38** are ✅ on the latest upstream release, **126** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.8.0` | ⚠️ outdated |
+| Debian 14 | `2.8.0` | ⚠️ outdated |
+| Debian 13 | `2.7.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
+| Arch | `2.8.3` | ✅ latest |
+| Fedora rawhide | `2.8.3` | ✅ latest |
+| Nix unstable | `2.8.1` | ⚠️ outdated |
+| Void | `2.8.3` | ✅ latest |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.8.3` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +90,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:09:34Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:05:21Z._
