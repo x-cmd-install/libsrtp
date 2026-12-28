@@ -1,39 +1,12 @@
-- repo: raspbian_testing
+- repo: chimera
   subrepo: main
-  srcname: libsrtp2
-  binnames:
-    - libsrtp2-dev
-    - libsrtp2-1
-    - libsrtp2-docs
-  visiblename: libsrtp2
-  version: 2.8.0
-  origversion: 2.8.0+ds-1
-  status: outdated
-  maintainers:
-    - pkg-voip-maintainers@lists.alioth.debian.org
-    - dr@jones.dk
-  categories:
-    - misc
-- repo: artix
-  subrepo: world
   srcname: libsrtp
   binname: libsrtp
   visiblename: libsrtp
   version: 2.8.3
-  origversion: 1:2.8.3-1
+  origversion: 2.8.3-r0
   status: newest
-  summary: Library for SRTP (Secure Realtime Transport Protocol)
-  licenses:
-    - BSD-3-Clause
-- repo: artix
-  subrepo: world
-  srcname: libsrtp
-  binname: libsrtp-docs
-  visiblename: libsrtp-docs
-  version: 2.8.3
-  origversion: 1:2.8.3-1
-  status: newest
-  summary: Library for SRTP (Secure Realtime Transport Protocol) (documentation)
+  summary: Library for Secure Real-Time Transport Protocol
   licenses:
     - BSD-3-Clause
 - repo: adelie_current
@@ -523,6 +496,28 @@
     - fallback-mnt-aur@repology
   licenses:
     - BSD
+- repo: artix
+  subrepo: world
+  srcname: libsrtp
+  binname: libsrtp-docs
+  visiblename: libsrtp-docs
+  version: 2.8.3
+  origversion: 1:2.8.3-1
+  status: newest
+  summary: Library for SRTP (Secure Realtime Transport Protocol) (documentation)
+  licenses:
+    - BSD-3-Clause
+- repo: artix
+  subrepo: world
+  srcname: libsrtp
+  binname: libsrtp
+  visiblename: libsrtp
+  version: 2.8.3
+  origversion: 1:2.8.3-1
+  status: newest
+  summary: Library for SRTP (Secure Realtime Transport Protocol)
+  licenses:
+    - BSD-3-Clause
 - repo: centos_7
   subrepo: os
   srcname: libsrtp
@@ -549,6 +544,16 @@
     - BSD
   categories:
     - System Environment/Libraries
+- repo: crux_38
+  subrepo: contrib
+  srcname: libsrtp
+  visiblename: libsrtp
+  version: 2.8.3
+  origversion: null
+  status: newest
+  summary: Secure Realtime transport protocol library
+  maintainers:
+    - tbier@posteo.de
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: libsrtp
@@ -646,17 +651,6 @@
 - repo: chimera
   subrepo: main
   srcname: libsrtp
-  binname: libsrtp
-  visiblename: libsrtp
-  version: 2.8.3
-  origversion: 2.8.3-r0
-  status: newest
-  summary: Library for Secure Real-Time Transport Protocol
-  licenses:
-    - BSD-3-Clause
-- repo: chimera
-  subrepo: main
-  srcname: libsrtp
   binname: libsrtp-devel
   visiblename: libsrtp-devel
   version: 2.8.3
@@ -730,16 +724,6 @@
   version: 2.7.0
   origversion: null
   status: outdated
-  summary: Secure Realtime transport protocol library
-  maintainers:
-    - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: libsrtp
-  visiblename: libsrtp
-  version: 2.8.3
-  origversion: null
-  status: newest
   summary: Secure Realtime transport protocol library
   maintainers:
     - tbier@posteo.de
@@ -1006,6 +990,23 @@
   categories:
     - net-libs
 - repo: fedora_40
+  subrepo: updates
+  srcname: libsrtp
+  binnames:
+    - libsrtp
+    - libsrtp-devel
+    - libsrtp-debuginfo
+    - libsrtp-debugsource
+  visiblename: libsrtp
+  version: 2.6.0
+  origversion: 2.6.0-1.fc40
+  status: outdated
+  summary: An implementation of the Secure Real-time Transport Protocol (SRTP)
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_40
   subrepo: release
   srcname: libsrtp
   binnames:
@@ -1018,23 +1019,6 @@
   version: 2.3.0
   origversion: 2.3.0-14.fc40
   status: legacy
-  summary: An implementation of the Secure Real-time Transport Protocol (SRTP)
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: libsrtp
-  binnames:
-    - libsrtp
-    - libsrtp-devel
-    - libsrtp-debuginfo
-    - libsrtp-debugsource
-  visiblename: libsrtp
-  version: 2.6.0
-  origversion: 2.6.0-1.fc40
-  status: outdated
   summary: An implementation of the Secure Real-time Transport Protocol (SRTP)
   licenses:
     - BSD-3-Clause
@@ -1327,12 +1311,12 @@
   subrepo: core/release
   srcname: libsrtp
   binnames:
-    - lib64srtp2_1
-    - lib64srtp2-devel
+    - libsrtp2_1
+    - libsrtp2-devel
   visiblename: libsrtp
-  version: 2.8.0
-  origversion: 2.8.0-1.mga11
-  status: outdated
+  version: 2.8.3
+  origversion: 2.8.3-1.mga11
+  status: newest
   summary: An implementation of the Secure Real-time Transport Protocol (SRTP)
   licenses:
     - BSD
@@ -1341,23 +1325,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: libsrtp
-  binname: libsrtp
-  visiblename: libsrtp
+  binname: libsrtp-docs
+  visiblename: libsrtp-docs
   version: 2.8.3
   origversion: 1:2.8.3-1
   status: newest
-  summary: Library for SRTP (Secure Realtime Transport Protocol)
+  summary: Library for SRTP (Secure Realtime Transport Protocol) (documentation)
   licenses:
     - BSD-3-Clause
 - repo: manjaro_stable
   subrepo: extra
   srcname: libsrtp
-  binname: libsrtp-docs
-  visiblename: libsrtp-docs
+  binname: libsrtp
+  visiblename: libsrtp
   version: 2.8.3
   origversion: 1:2.8.3-1
   status: newest
-  summary: Library for SRTP (Secure Realtime Transport Protocol) (documentation)
+  summary: Library for SRTP (Secure Realtime Transport Protocol)
   licenses:
     - BSD-3-Clause
 - repo: manjaro_testing
@@ -1404,18 +1388,6 @@
   summary: Library for SRTP (Secure Realtime Transport Protocol) (documentation)
   licenses:
     - BSD-3-Clause
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: libsrtp
-  visiblename: libsrtp
-  version: 1.6.0
-  origversion: 1.6.0-2.19
-  status: legacy
-  summary: Secure Real-Time Transport Protocol (SRTP) library
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Development/Libraries/C and C++
 - repo: msys2_clang64
   srcname: mingw-w64-libsrtp
   binname: mingw-w64-clang-x86_64-libsrtp
@@ -1803,6 +1775,18 @@
     - System/Libraries
 - repo: opensuse_leap_15_5
   subrepo: main/oss
+  srcname: libsrtp
+  visiblename: libsrtp
+  version: 1.6.0
+  origversion: 1.6.0-2.19
+  status: legacy
+  summary: Secure Real-Time Transport Protocol (SRTP) library
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Development/Libraries/C and C++
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
   srcname: libsrtp2
   visiblename: libsrtp2
   version: 2.2.0
@@ -1866,6 +1850,16 @@
     - jiri@slachta.eu
   categories:
     - libs
+- repo: starkos
+  subrepo: main
+  srcname: libsrtp
+  visiblename: libsrtp
+  version: 2.8.3
+  origversion: 2.8.3-1
+  status: newest
+  summary: Library for SRTP (Secure Realtime Transport Protocol)
+  maintainers:
+    - starkos@disroot.org
 - repo: openwrt_24_10_x86_64
   subrepo: telephony
   srcname: feeds/telephony/libs/libsrtp
@@ -1896,7 +1890,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: libsrtp2
   binnames:
     - libsrtp2-dev
@@ -1912,7 +1906,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: libsrtp2
   binnames:
     - libsrtp2-dev
@@ -1940,9 +1934,9 @@
   subrepo: main
   srcname: network/library/libsrtp
   visiblename: libsrtp
-  version: 2.7.0
+  version: 2.8.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Secure Real-time Transport Protocol implementation.
   maintainers:
     - admin@pisilinux.org
@@ -2029,6 +2023,22 @@
     - dr@jones.dk
   categories:
     - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: libsrtp2
+  binnames:
+    - libsrtp2-dev
+    - libsrtp2-1
+    - libsrtp2-docs
+  visiblename: libsrtp2
+  version: 2.8.0
+  origversion: 2.8.0+ds-1
+  status: outdated
+  maintainers:
+    - pkg-voip-maintainers@lists.alioth.debian.org
+    - dr@jones.dk
+  categories:
+    - misc
 - repo: rocky_8
   subrepo: AppStream
   srcname: libsrtp
@@ -2062,23 +2072,6 @@
   categories:
     - Unspecified
 - repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: libsrtp
-  binnames:
-    - lib64srtp1
-    - lib64srtp-devel
-  visiblename: libsrtp
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: legacy
-  summary: Secure Real-time Transport Protocol (SRTP)
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - GPL
-  categories:
-    - System/Libraries
-- repo: rosa_2019_1
   subrepo: main/release
   srcname: libsrtp2
   binnames:
@@ -2093,6 +2086,23 @@
     - alexander@mezon.ru
   licenses:
     - BSD
+  categories:
+    - System/Libraries
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: libsrtp
+  binnames:
+    - lib64srtp1
+    - lib64srtp-devel
+  visiblename: libsrtp
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: legacy
+  summary: Secure Real-time Transport Protocol (SRTP)
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - GPL
   categories:
     - System/Libraries
 - repo: rosa_13
@@ -2184,16 +2194,6 @@
     - anton@samokhvalov.xyz
   categories:
     - lib
-- repo: starkos
-  subrepo: main
-  srcname: libsrtp
-  visiblename: libsrtp
-  version: 2.8.3
-  origversion: 2.8.3-1
-  status: newest
-  summary: Library for SRTP (Secure Realtime Transport Protocol)
-  maintainers:
-    - starkos@disroot.org
 - repo: t2
   srcname: libsrtp
   visiblename: libsrtp
