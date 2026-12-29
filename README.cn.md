@@ -50,36 +50,18 @@ x install libsrtp
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 491 · **开放 PR**: 11 · **已关闭 issue**: 292 · **开放 issue**: 11 · **提交数**: 1918
+- **发布数**: 19 · **已合并 PR**: 491 · **开放 PR**: 12 · **已关闭 issue**: 292 · **开放 issue**: 11 · **提交数**: 1918
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 28 | 8 | 0 | 0 | 18 |
-| last60d | 2026-10-29 | 1 | 47 | 9 | 0 | 0 | 44 |
-| 90d | 2026-09-29 | 1 | 54 | 9 | 1 | 0 | 52 |
-| last180d | 2026-07-01 | 2 | 61 | 9 | 3 | 1 | 65 |
-| 360d | 2026-01-02 | 3 | 85 | 9 | 9 | 1 | 104 |
-| last720d | 2025-01-07 | 4 | 108 | 10 | 23 | 4 | 223 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/libsrtp) 上共有 **183** 个发行版报告此项目。**38** 个 ✅ 已是最新上游版本，**126** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.8.0` | ⚠️ outdated |
-| Debian 14 | `2.8.0` | ⚠️ outdated |
-| Debian 13 | `2.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
-| Arch | `2.8.3` | ✅ latest |
-| Fedora rawhide | `2.8.3` | ✅ latest |
-| Nix unstable | `2.8.1` | ⚠️ outdated |
-| Void | `2.8.3` | ✅ latest |
-| Alpine edge | `2.8.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.8.3` | ✅ latest |
+| 30d | 2026-11-29 | 1 | 27 | 9 | 0 | 0 | 18 |
+| last60d | 2026-10-30 | 1 | 47 | 10 | 0 | 0 | 44 |
+| 90d | 2026-09-30 | 1 | 54 | 10 | 1 | 0 | 52 |
+| last180d | 2026-07-02 | 2 | 61 | 10 | 3 | 1 | 65 |
+| 360d | 2026-01-03 | 3 | 85 | 10 | 9 | 1 | 104 |
+| last720d | 2025-01-08 | 4 | 108 | 11 | 23 | 4 | 223 |
 
 ## 改进这些数据
 
@@ -90,4 +72,4 @@ libsrtp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:05:21Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:32:38Z._
