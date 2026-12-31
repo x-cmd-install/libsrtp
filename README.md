@@ -46,22 +46,40 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,410 · **Forks**: 542 · **Open issues**: 303 · **Contributors**: 98
+- **Stars**: 1,411 · **Forks**: 542 · **Open issues**: 303 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 12 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
+- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 13 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 24 | 9 | 0 | 0 | 18 |
-| last60d | 2026-10-31 | 1 | 47 | 10 | 0 | 0 | 44 |
-| 90d | 2026-10-01 | 1 | 54 | 10 | 1 | 0 | 52 |
-| last180d | 2026-07-03 | 2 | 60 | 10 | 3 | 1 | 65 |
-| 360d | 2026-01-04 | 3 | 85 | 10 | 9 | 1 | 104 |
-| last720d | 2025-01-09 | 4 | 108 | 11 | 23 | 4 | 223 |
+| 30d | 2026-12-01 | 1 | 21 | 10 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 1 | 46 | 11 | 0 | 0 | 44 |
+| 90d | 2026-10-02 | 1 | 54 | 11 | 1 | 0 | 52 |
+| last180d | 2026-07-04 | 2 | 60 | 11 | 3 | 1 | 65 |
+| 360d | 2026-01-05 | 3 | 85 | 11 | 9 | 1 | 104 |
+| last720d | 2025-01-10 | 4 | 108 | 12 | 23 | 4 | 223 |
+
+## Distribution status
+
+Reported by **183** distros on [repology.org](https://repology.org/project/libsrtp). **38** are ✅ on the latest upstream release, **126** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.8.0` | ⚠️ outdated |
+| Debian 14 | `2.8.0` | ⚠️ outdated |
+| Debian 13 | `2.7.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
+| Arch | `2.8.3` | ✅ latest |
+| Fedora rawhide | `2.8.3` | ✅ latest |
+| Nix unstable | `2.8.1` | ⚠️ outdated |
+| Void | `2.8.3` | ✅ latest |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.8.3` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +90,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:56:32Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:55Z._
