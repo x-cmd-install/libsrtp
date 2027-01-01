@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,411 · **Forks**: 542 · **Open issues**: 303 · **Contributors**: 98
+- **Stars**: 1,411 · **Forks**: 543 · **Open issues**: 303 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 13 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
+- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 14 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 21 | 10 | 0 | 0 | 18 |
-| last60d | 2026-11-01 | 1 | 46 | 11 | 0 | 0 | 44 |
-| 90d | 2026-10-02 | 1 | 54 | 11 | 1 | 0 | 52 |
-| last180d | 2026-07-04 | 2 | 60 | 11 | 3 | 1 | 65 |
-| 360d | 2026-01-05 | 3 | 85 | 11 | 9 | 1 | 104 |
-| last720d | 2025-01-10 | 4 | 108 | 12 | 23 | 4 | 223 |
+| 30d | 2026-12-02 | 1 | 21 | 11 | 0 | 0 | 18 |
+| last60d | 2026-11-02 | 1 | 45 | 12 | 0 | 0 | 44 |
+| 90d | 2026-10-03 | 1 | 54 | 12 | 1 | 0 | 52 |
+| last180d | 2026-07-05 | 2 | 60 | 12 | 3 | 1 | 65 |
+| 360d | 2026-01-06 | 3 | 85 | 12 | 8 | 1 | 104 |
+| last720d | 2025-01-11 | 4 | 108 | 13 | 23 | 4 | 223 |
 
 ## Distribution status
 
@@ -90,4 +90,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:55Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:22:23Z._
