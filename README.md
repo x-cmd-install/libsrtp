@@ -50,36 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 14 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
+- **Releases**: 19 · **Merged PRs**: 491 · **Open PRs**: 15 · **Closed issues**: 292 · **Open issues**: 11 · **Commits**: 1918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 21 | 11 | 0 | 0 | 18 |
-| last60d | 2026-11-02 | 1 | 45 | 12 | 0 | 0 | 44 |
-| 90d | 2026-10-03 | 1 | 54 | 12 | 1 | 0 | 52 |
-| last180d | 2026-07-05 | 2 | 60 | 12 | 3 | 1 | 65 |
-| 360d | 2026-01-06 | 3 | 85 | 12 | 8 | 1 | 104 |
-| last720d | 2025-01-11 | 4 | 108 | 13 | 23 | 4 | 223 |
-
-## Distribution status
-
-Reported by **183** distros on [repology.org](https://repology.org/project/libsrtp). **38** are ✅ on the latest upstream release, **126** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.8.0` | ⚠️ outdated |
-| Debian 14 | `2.8.0` | ⚠️ outdated |
-| Debian 13 | `2.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
-| Arch | `2.8.3` | ✅ latest |
-| Fedora rawhide | `2.8.3` | ✅ latest |
-| Nix unstable | `2.8.1` | ⚠️ outdated |
-| Void | `2.8.3` | ✅ latest |
-| Alpine edge | `2.8.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.8.3` | ✅ latest |
+| 30d | 2026-12-03 | 1 | 21 | 12 | 0 | 0 | 18 |
+| last60d | 2026-11-03 | 1 | 45 | 13 | 0 | 0 | 44 |
+| 90d | 2026-10-04 | 1 | 54 | 13 | 1 | 0 | 52 |
+| last180d | 2026-07-06 | 2 | 60 | 13 | 3 | 1 | 65 |
+| 360d | 2026-01-07 | 3 | 84 | 13 | 8 | 1 | 104 |
+| last720d | 2025-01-12 | 4 | 108 | 14 | 23 | 4 | 223 |
 
 ## Improve this data
 
@@ -90,4 +72,4 @@ Install metadata for libsrtp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:22:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:52:51Z._
